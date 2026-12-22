@@ -1,0 +1,41 @@
+# Visual Studio / .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esults/
+
+# Visual Studio local cache and user-specific files
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.slnLaunch.user
+
+# Rider / VS Code local settings
+.idea/
+.vscode/
+
+# NuGet / Paket artifacts
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish / Packaging outputs
+[Pp]ublish/
+*.publish.xml
+*.pubxml
+
+# Local secret overrides
+appsettings.Local.json
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

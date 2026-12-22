@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Contacts\\Contacts.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Contacts.Web\\Contacts.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
